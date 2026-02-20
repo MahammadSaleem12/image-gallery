@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>📸 Image Gallery</h1>
+
+        <input type="text" id="search" placeholder="Search images...">
+
+        <div class="filters">
+            <button data-cat="all" class="active">All</button>
+            <button data-cat="nature">Nature</button>
+            <button data-cat="city">City</button>
+            <button data-cat="animals">Animals</button>
+        </div>
+    </header>
+
+    <!-- Gallery -->
+    <div class="gallery" id="gallery"></div>
+
+    <!-- Modal -->
+    <div id="modal" class="modal">
+        <span class="close">&times;</span>
+        <img id="modalImg">
+        <div class="nav prev">&#10094;</div>
+        <div class="nav next">&#10095;</div>
+        <p id="caption"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
